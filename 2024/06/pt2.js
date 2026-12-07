@@ -71,6 +71,3 @@ for (let i = 0; i < grid.length; ++i) {
 
 console.log('Part 2');
 console.log(count);
-// 2112 - too low
-// 2113 - too low
-// 2222 - too high
